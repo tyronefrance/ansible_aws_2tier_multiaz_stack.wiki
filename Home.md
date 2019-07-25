@@ -1,6 +1,5 @@
 ## PREREQUISITS
 ### AMAZON AWS RESOURCE LIMITS:
-{code}
 - 3 x EC2 Instances
 - 4 x elastic ips
 - 3 x nat gateways
@@ -8,7 +7,7 @@
 - 3 x private subnets
 - 3 x public subnets
 - 1 x elastic load balancer
-{code}
+
 
 
 
